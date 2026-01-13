@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Updated",
+      "email": "john@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Alice",
+      "email": "alice@example.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 1299.99,
+      "stock": 5
+    },
+    {
+      "id": 3,
+      "name": "Keyboard",
+      "price": 79.99,
+      "stock": 30
+    }
+  ],
+  "orders": [
+    {
+      "id": 2,
+      "userId": 1,
+      "productId": 1,
+      "quantity": 3,
+      "status": "pending"
+    }
+  ]
+}
